@@ -9,3 +9,10 @@ https://openreview.net/profile?id=~Tong_Guo1
 https://www.techrxiv.org/authors/Tong_Guo/10040126
 
 https://orcid.org/0000-0001-7554-5900
+
+——————
+
+https://blog.csdn.net/guotong1988
+
+https://zhuanlan.zhihu.com/paper-reading
+
