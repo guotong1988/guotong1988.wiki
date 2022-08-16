@@ -16,3 +16,4 @@ https://blog.csdn.net/guotong1988
 
 https://zhuanlan.zhihu.com/paper-reading
 
+https://www.linkedin.cn/incareer/in/guotong1988
