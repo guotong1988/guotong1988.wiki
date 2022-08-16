@@ -17,3 +17,11 @@ https://blog.csdn.net/guotong1988
 https://zhuanlan.zhihu.com/paper-reading
 
 https://www.linkedin.cn/incareer/in/guotong1988
+
+https://weibo.com/guotong1988
+
+https://www.douban.com/people/guotong1988
+
+https://space.bilibili.com/447278957
+
+https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8Ne4
