@@ -1,3 +1,5 @@
+# 学术类
+
 https://scholar.google.com/citations?user=4J7HYNAAAAAJ
 
 https://www.researchgate.net/profile/Tong-Guo-10
@@ -11,6 +13,8 @@ https://www.techrxiv.org/authors/TechOnly_Guo/10040126
 https://orcid.org/0000-0001-7554-5900
 
 ——————
+
+# 社交类
 
 https://blog.csdn.net/guotong1988
 
@@ -33,6 +37,9 @@ https://gitcode.net/guotong1988
 https://guotong1988.github.io/
 
 ——————
+
+# 论坛类
+
 
 https://tieba.baidu.com/home/main?id=tb.1.aebf6ffb.p1X6RJ1Thoxk05tUcN86hQ
 
