@@ -12,11 +12,19 @@ https://www.techrxiv.org/authors/TechOnly_Guo/10040126
 
 https://orcid.org/0000-0001-7554-5900
 
-# 社交类
+https://guotong1988.github.io/
+
+# 技术类
 
 https://blog.csdn.net/guotong1988
 
 https://zhuanlan.zhihu.com/paper-reading
+
+https://stackoverflow.com/users/2455061/dunkonly
+
+https://gitcode.net/guotong1988
+
+# 社交类
 
 https://www.linkedin.cn/incareer/in/guotong1988
 
@@ -30,9 +38,6 @@ https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8
 
 https://www.toutiao.com/c/user/token/MS4wLjABAAAAc4rOGHwWHhlbc3qlyHG6Wz_9IPnORkkdKpA6tOKo9OM
 
-https://gitcode.net/guotong1988
-
-https://guotong1988.github.io/
 
 # 论坛类
 
