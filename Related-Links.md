@@ -38,9 +38,13 @@ https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8
 
 https://www.toutiao.com/c/user/token/MS4wLjABAAAAc4rOGHwWHhlbc3qlyHG6Wz_9IPnORkkdKpA6tOKo9OM
 
+https://instagram.com/guotong198801/
+
+https://twitter.com/guotong198801
+
+https://facebook.com/guotong1988
 
 # 论坛类
-
 
 https://tieba.baidu.com/home/main?id=tb.1.aebf6ffb.p1X6RJ1Thoxk05tUcN86hQ
 
