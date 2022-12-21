@@ -8,7 +8,7 @@ https://xueshu.baidu.com/scholarID/CN-BJ9KLH8J
 
 https://openreview.net/profile?id=~Tong_Guo1
 
-https://www.techrxiv.org/authors/TechOnly_Guo/10040126
+https://www.techrxiv.org/authors/Tong_Guo/10040126
 
 https://orcid.org/0000-0001-7554-5900
 
