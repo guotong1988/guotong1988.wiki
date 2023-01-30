@@ -24,6 +24,8 @@ https://stackoverflow.com/users/2455061/dunkonly
 
 https://gitcode.net/guotong1988
 
+https://readpaper.com/user/749206953160871937
+
 # 社交类
 
 https://www.linkedin.cn/incareer/in/guotong1988
