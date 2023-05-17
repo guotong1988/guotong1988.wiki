@@ -26,8 +26,6 @@ https://gitcode.net/guotong1988
 
 # 社交类
 
-https://www.linkedin.cn/incareer/in/guotong1988
-
 https://weibo.com/guotong1988
 
 https://www.douban.com/people/guotong1988
