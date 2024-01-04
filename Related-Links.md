@@ -6,7 +6,7 @@ https://www.researchgate.net/profile/Tong-Guo-10
 
 https://openreview.net/profile?id=~Tong_Guo1
 
-https://www.techrxiv.org/authors/Tong_Guo/10040126
+https://www.techrxiv.org/users/679328
 
 https://guotong1988.github.io/
 
