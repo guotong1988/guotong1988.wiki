@@ -16,12 +16,6 @@ https://blog.csdn.net/guotong1988
 
 https://zhuanlan.zhihu.com/paper-reading
 
-https://stackoverflow.com/users/2455061
-
-https://gitcode.net/guotong1988
-
-https://huggingface.co/guotong1988
-
 # 社交类
 
 https://weibo.com/guotong1988
