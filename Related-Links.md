@@ -22,8 +22,6 @@ https://weibo.com/guotong1988
 
 https://www.douban.com/people/guotong1988
 
-https://space.bilibili.com/1963610212
-
 https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8Ne4
 
 https://www.toutiao.com/c/user/token/MS4wLjABAAAAc4rOGHwWHhlbc3qlyHG6Wz_9IPnORkkdKpA6tOKo9OM
