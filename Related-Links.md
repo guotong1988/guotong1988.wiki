@@ -8,7 +8,7 @@ https://openreview.net/profile?id=~Tong_Guo1
 
 https://www.techrxiv.org/users/679328
 
-https://guotong1988.github.io/
+https://guotong1988.github.io/core_research/
 
 # 技术类
 
