@@ -1,3 +1,3 @@
-Super Universal Robot
+1. Super Universal Robot
  
-Controlled Nuclear Fusion
+2. Controlled Nuclear Fusion
