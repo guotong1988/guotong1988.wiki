@@ -42,6 +42,4 @@ https://my.hupu.com/52885101729129
 
 https://fans.sports.qq.com/#/u/1516245122729115652
 
-https://www.quora.com/profile/RoseBrook
-
 https://www.reddit.com/user/RoseBrook1988/
