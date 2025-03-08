@@ -1,1 +1,3 @@
-无人扶我青云志，我自踏雪至山巅。
+![](https://github.com/guotong1988/guotong1988/blob/main/1.jpg)
+
+![](https://github.com/guotong1988/guotong1988/blob/main/2.jpg)
