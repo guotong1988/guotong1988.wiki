@@ -5,3 +5,5 @@
 [openreview](https://openreview.net/profile?id=%7ETong_Guo1)
 
 [toutiao](https://www.toutiao.com/c/user/token/CidLsIudihFBW1anlKZmlQqMwXirSzwdoAoPxwYOSqATTMpXZQFCwR8aSQo8AAAAAAAAAAAAAE-RDZvanHt9rcjgB0a-jpq3GNDtN-twXoi3yllb3GNHBR3XClD5z58QzBEgWKaDWFQdEOig_g0Yw8WD6gQiAQP6pKig)
+
+[douyin.com](https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8Ne4)
