@@ -8,6 +8,4 @@
 
 [douyin](https://www.douyin.com/user/MS4wLjABAAAA1-ZxvoXGxjZV1b_bxIMuRiKrrIne9HpoZWT7z9A8Ne4)
 
-[gitcode.net](https://gitcode.net/guotong1988)
-
 [gitcode.com](https://gitcode.com/guotong198801)
