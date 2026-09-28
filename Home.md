@@ -12,4 +12,4 @@
 
 [bilibili](https://space.bilibili.com/447278957)
 
-[xhs](https://xhslink.cn/o/9ktJBJ8pfrT )
+[xhs](https://xhslink.cn/o/9ktJBJ8pfrT)
