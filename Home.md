@@ -11,3 +11,5 @@
 [gitcode.com](https://gitcode.com/guotong198801)
 
 [bilibili](https://space.bilibili.com/447278957)
+
+[zhihu](https://www.zhihu.com/people/guotong1988)
